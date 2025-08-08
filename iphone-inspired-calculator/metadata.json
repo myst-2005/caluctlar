@@ -1,0 +1,6 @@
+{
+  "name": "iPhone Inspired Calculator",
+  "description": "A functional and visually aesthetic calculator inspired by the design of the iPhone's native calculator app. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
